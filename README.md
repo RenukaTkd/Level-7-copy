@@ -57,6 +57,8 @@ practice (`reports/business_impact.csv`). Full detail: [`reports/model_report.md
 
 ## Quick start (VS Code, macOS/Windows/Linux)
 
+Full step-by-step instructions, including deployment and troubleshooting: **[SETUP.md](SETUP.md)**.
+
 Requires **Python 3.11+** (3.12 recommended, which matches Vercel). On macOS, XGBoost also needs OpenMP:
 `brew install libomp`.
 
