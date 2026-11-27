@@ -126,3 +126,4 @@ tests/                     unit + API tests
 6. [Business impact](docs/06_business_impact.md)
 7. [KSB mapping](docs/07_ksb_mapping.md)
 8. [LLM comparison](docs/08_llm_comparison.md)
+9. [Data guide (illustrated)](docs/DATA_GUIDE.md)
