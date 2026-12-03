@@ -127,3 +127,4 @@ tests/                     unit + API tests
 7. [KSB mapping](docs/07_ksb_mapping.md)
 8. [LLM comparison](docs/08_llm_comparison.md)
 9. [Data guide (illustrated)](docs/DATA_GUIDE.md)
+10. [Preprocessing, train–test split and base model (Word)](docs/Preprocessing_Split_Base_Model.docx)

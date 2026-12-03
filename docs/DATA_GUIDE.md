@@ -156,7 +156,7 @@ Because the forecast reaches 14 days ahead, anything in the last 14 days is unkn
 
 The same features are built twice, once with covers and once with revenue as the target, giving two models.
 
-The first 364 days have no `lag_364` value. XGBoost handles these missing values natively, so no rows are dropped.
+The first 364 days have no `lag_364` value, so training drops any row with an incomplete feature, and closed days too. The final model therefore learns from 670 of the 1,035 days. Those early days still supply the lag values for later rows.
 
 ## Using real data, privacy and versioning
 
